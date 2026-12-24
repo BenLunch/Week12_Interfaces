@@ -1,6 +1,6 @@
 package ie.atu.lab9;
 
-public class Invoice implements Printable
+public class Invoice implements Printable, Identifiable
 {
 
         private final String invoiceNumber;
@@ -9,6 +9,11 @@ public class Invoice implements Printable
         public Invoice(String invoiceNumber, double total) {
             this.invoiceNumber = invoiceNumber;
             this.total = total;
+        }
+
+        @Override
+        public String getId() {
+            return invoiceNumber;
         }
 
         @Override
